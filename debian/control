@@ -1,0 +1,18 @@
+Source: rpcbind
+Section: net
+Priority: optional
+Maintainer: Anibal Monsalve Salazar <anibal@debian.org>
+Build-Depends: debhelper (>= 11), pkg-config, libtirpc-dev (>= 1.0.2), libwrap0-dev, libsystemd-dev [linux-any]
+Standards-Version: 4.2.1
+Homepage: http://sourceforge.net/projects/rpcbind/
+
+Package: rpcbind
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, lsb-base (>= 4.1+Debian3), adduser
+Conflicts: portmap
+Provides: portmap
+Breaks: libc-bin (<< 2.16)
+Replaces: libc-bin (<< 2.16)
+Description: converts RPC program numbers into universal addresses
+ The rpcbind utility is a server that converts RPC program numbers
+ into universal addresses.
