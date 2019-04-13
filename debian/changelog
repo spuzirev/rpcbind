@@ -1,3 +1,9 @@
+rpcbind (1.2.5-1) UNRELEASED; urgency=medium
+
+  * New maintainer (Closes: #925033)
+
+ -- Josue Ortega <josue@debian.org>  Sat, 13 Apr 2019 10:37:54 -0600
+
 rpcbind (1.2.5-0.3) unstable; urgency=medium
 
   * Non-maintainer upload.
