@@ -44,7 +44,7 @@ Copyright: 1995 Olaf Kirch
 License: BSD-3-Clause
 
 Files: man/rpcinfo.8
-       man/rpcbind-fr.i
+       man/rpcbind-fr.8
        man/rpcbind.8
 Copyright: 1989 AT&T
            1991 Sun Microsystems, Inc.
