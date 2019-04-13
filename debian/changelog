@@ -1,6 +1,7 @@
 rpcbind (1.2.5-1) UNRELEASED; urgency=medium
 
   * New maintainer (Closes: #925033)
+  * debian/copyright: Update to use DEP-5 Format
 
  -- Josue Ortega <josue@debian.org>  Sat, 13 Apr 2019 10:37:54 -0600
 
