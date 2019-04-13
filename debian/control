@@ -8,6 +8,7 @@ Homepage: http://sourceforge.net/projects/rpcbind/
 
 Package: rpcbind
 Architecture: any
+Pre-Depends: ${misc:Pre-Depends}
 Depends: ${shlibs:Depends}, ${misc:Depends}, lsb-base (>= 4.1+Debian3), adduser
 Conflicts: portmap
 Provides: portmap

@@ -5,8 +5,10 @@ rpcbind (1.2.5-1) UNRELEASED; urgency=medium
   * Bump Standards-Version to 4.3.0, no changes were required.
   * debian/postinst: Remove code check for code prepared prior to the
     release of oldstable.
-  * debian/control: Update dependency on  debhelper to use
-    debhelper-compat (=12)
+  * debian/control:
+    - Update dependency on  debhelper to use debhelper-compat (=12).
+    - Add Pre-Depends field since maintainer script uses --skip-systemd-native
+      flag.
 
  -- Josue Ortega <josue@debian.org>  Sat, 13 Apr 2019 10:37:54 -0600
 
