@@ -3,7 +3,7 @@
 # start/stop rpcbind daemon.
 
 ### BEGIN INIT INFO
-# Provides:          rpcbind
+# Provides:          rpcbind portmap
 # Required-Start:    $network $local_fs
 # Required-Stop:     $network $local_fs
 # Default-Start:     S
