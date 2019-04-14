@@ -3,6 +3,7 @@ rpcbind (1.2.5-2) UNRELEASED; urgency=medium
   * debian/control: Add Vcs-* fields.
   * Fix init script to avoid the use of the command `stat` in case /usr is
     not mounted (Closes: #912237).
+  * Fix typo at init script (Closes: #920495)
 
  -- Josue Ortega <josue@debian.org>  Sun, 14 Apr 2019 12:38:36 -0600
 

@@ -48,7 +48,7 @@ start ()
     pid=$( pidofproc /sbin/rpcbind )
     if [ -n "$pid" ]
     then
-        log_action_msg "Already running: rcpbind"
+        log_action_msg "Already running: rpcbind"
         exit 0
     fi
     log_daemon_msg "Starting RPC port mapper daemon" "rpcbind"
