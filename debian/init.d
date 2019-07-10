@@ -64,7 +64,7 @@ start ()
 stop ()
 {
     log_daemon_msg "Stopping RPC port mapper daemon" "rpcbind"
-    start-stop-daemon --stop --quiet --oknodo --exec /sbin/rpcbind
+    start-stop-daemon --stop --quiet --retry=TERM/30/KILL/5 --oknodo --exec /sbin/rpcbind
     rm -f "$PIDFILE"
     log_end_msg $?
 }
