@@ -4,22 +4,13 @@ Last-Update: 2019-07-27
 
 --- a/man/rpcbind.8
 +++ b/man/rpcbind.8
-@@ -2,7 +2,7 @@
- .\" Copyright 1989 AT&T
- .\" Copyright 1991 Sun Microsystems, Inc.
- .\" $FreeBSD: src/usr.sbin/rpcbind/rpcbind.8,v 1.5 2002/11/27 15:33:47 ru Exp $
--
-+n
- .Dd September 14, 1992
- .Dt RPCBIND 8
- .Os
 @@ -138,6 +138,12 @@
  .Nm
  terminates.
  .El
 +.Sh FILES
-+.It F1 /etc/default/rpcbind
-+If this file exists, rpcbind will use the specified options.
++.I "/etc/default/rpcbind"
++If this file exists, rpcbind will use the specified options. 
 +.N
 +The default options are set as "-w -f"
 +
