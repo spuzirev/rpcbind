@@ -1,0 +1,19 @@
+Description: Add Files section to manpage
+Author: Josue Ortega <josue@debian.org>
+Last-Update: 2019-07-27
+
+--- a/man/rpcbind.8
++++ b/man/rpcbind.8
+@@ -138,6 +138,12 @@
+ .Nm
+ terminates.
+ .El
++.Sh FILES
++.I "/etc/default/rpcbind"
++If this file exists, rpcbind will use the specified options. 
++.N
++The default options are set as "-w -f"
++
+ .Sh NOTES
+ All RPC servers must be restarted if
+ .Nm

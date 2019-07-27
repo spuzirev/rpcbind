@@ -2,6 +2,7 @@ rpcbind (1.2.5-4) UNRELEASED; urgency=medium
 
   * debian/init.d: Add retry at stop function to avoid racy restart
     (Closes: #804670)
+  * Add debian/rpcbind.default file. (Closes: #737276)
 
  -- Josue Ortega <josue@debian.org>  Wed, 10 Jul 2019 07:41:21 -0600
 
