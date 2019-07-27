@@ -2,6 +2,6 @@ rpcbind (1.2.5-4) unstable; urgency=medium
 
   rpcbind now ships a default configuration file under '/etc/default'. If
   /etc/rpcbind.conf exists the default configuration file values will
-   be overriden.
+   be overridden.
 
  -- Josue Ortega <josue@debian.org>  Sat, 27 Jul 2019 15:10:35 -0300
