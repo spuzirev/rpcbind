@@ -9,11 +9,9 @@ case is an error.
 Signed-off-by: sacrificial-spam-address@horizon.com
 Tested-by: Anibal Monsalve Salazar <anibal@debian.org>
 
-Index: rpcbind-0.2.1/src/rpcbind.c
-===================================================================
---- rpcbind-0.2.1.orig/src/rpcbind.c
-+++ rpcbind-0.2.1/src/rpcbind.c
-@@ -778,13 +778,18 @@ parseargs(int argc, char *argv[])
+--- a/src/rpcbind.c
++++ b/src/rpcbind.c
+@@ -911,13 +911,18 @@
  		case 'f':
  			dofork = 0;
  			break;

@@ -2,7 +2,7 @@ rpcinfo.8 renamed as rpcinfo.7
 
 --- a/man/rpcbind.8
 +++ b/man/rpcbind.8
-@@ -145,5 +145,4 @@ is restarted.
+@@ -151,5 +151,4 @@
  .Sh SEE ALSO
  .Xr rpcinfo 8
  .Sh LINUX PORT
@@ -11,7 +11,7 @@ rpcinfo.8 renamed as rpcinfo.7
 +Aurelien Charbon <aurelien.charbon@bull.net>
 --- a/man/rpcinfo.8
 +++ b/man/rpcinfo.8
-@@ -303,7 +303,7 @@ option to display a more concise list:
+@@ -303,7 +303,7 @@
  	example$ rpcinfo -s klaxon
  .Ed
  .Bl -column "program" "w,x,y,z" "local,tcp,udp,tcp6,udp6" "nlockmgr" "super-user"

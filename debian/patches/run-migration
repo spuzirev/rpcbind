@@ -4,11 +4,9 @@ Description: Fix to look directly in /run instead of via the /var/run symlink
  and in wheezy and later /var/run is a symlink to /run, look up our files in
  /run directly.  This ensures rpcbind can be started early in boot without
  any races.
-Index: rpcbind-0.2.1/src/rpcbind.c
-===================================================================
---- rpcbind-0.2.1.orig/src/rpcbind.c
-+++ rpcbind-0.2.1/src/rpcbind.c
-@@ -93,7 +93,14 @@ char *rpcbinduser = NULL;
+--- a/src/rpcbind.c
++++ b/src/rpcbind.c
+@@ -106,7 +106,14 @@
  /* who to suid to if -s is given */
  #define RUN_AS  "daemon"
  
@@ -24,10 +22,8 @@ Index: rpcbind-0.2.1/src/rpcbind.c
  
  int runasdaemon = 0;
  int insecure = 0;
-Index: rpcbind-0.2.1/src/rpcinfo.c
-===================================================================
---- rpcbind-0.2.1.orig/src/rpcinfo.c
-+++ rpcbind-0.2.1/src/rpcinfo.c
+--- a/src/rpcinfo.c
++++ b/src/rpcinfo.c
 @@ -75,6 +75,13 @@
  #define	MAX_VERS	((u_long)4294967295UL)
  #define	UNKNOWN		"unknown"
