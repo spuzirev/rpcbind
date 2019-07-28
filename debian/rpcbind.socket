@@ -1,6 +1,7 @@
 [Unit]
 Description=RPCbind Server Activation Socket
 DefaultDependencies=no
+Before=sockets.target
 
 [Socket]
 ListenStream=/run/rpcbind.sock
