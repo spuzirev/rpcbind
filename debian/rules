@@ -19,7 +19,7 @@ override_dh_auto_configure:
 	dh_auto_configure -- --sbindir=/sbin --enable-warmstarts --enable-libwrap --with-statedir=/run/rpcbind --with-rpcuser=_rpc $(CONFIGURE_EXTRA_FLAGS)
 
 override_dh_installinit:
-	dh_installinit 
+	dh_installinit
 	install -d debian/rpcbind/etc/insserv.conf.d
 	cp debian/insserv.conf debian/rpcbind/etc/insserv.conf.d/rpcbind
 

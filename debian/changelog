@@ -1,10 +1,10 @@
-rpcbind (1.2.5-5) UNRELEASED; urgency=medium
+rpcbind (1.2.5-5) unstable; urgency=medium
 
   * debian/rules: Add --no-restart-after-upgrade option to
     dh_installsystemd to avoid race condition at rpcbind.socket
     initialization (Closes: #933268)
 
- -- Josue Ortega <josue@debian.org>  Sun, 28 Jul 2019 20:49:06 -0300
+ -- Josue Ortega <josue@debian.org>  Mon, 05 Aug 2019 19:31:11 -0600
 
 rpcbind (1.2.5-4) unstable; urgency=medium
 
