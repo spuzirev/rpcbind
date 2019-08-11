@@ -1,10 +1,10 @@
-rpcbind (1.2.5-6) UNRELEASED; urgency=medium
+rpcbind (1.2.5-6) unstable; urgency=medium
 
   * debian/init.d: Restore retry at stop function to avoid racy restart
     (Removed by mistake in previous revision)
   * debian/rpcbind.socket: Remove Before=sockets.target directive
 
- -- Josue Ortega <josue@debian.org>  Sun, 11 Aug 2019 17:08:41 -0600
+ -- Josue Ortega <josue@debian.org>  Sun, 11 Aug 2019 17:21:39 -0600
 
 rpcbind (1.2.5-5) unstable; urgency=medium
 
