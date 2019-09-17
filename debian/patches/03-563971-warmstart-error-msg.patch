@@ -11,9 +11,9 @@ Tested-by: Anibal Monsalve Salazar <anibal@debian.org>
 
 --- a/src/rpcbind.c
 +++ b/src/rpcbind.c
-@@ -911,13 +911,18 @@
- 		case 'f':
- 			dofork = 0;
+@@ -915,13 +915,18 @@
+ 		case 'r':
+             rmtcalls = 1;
  			break;
 -#ifdef WARMSTART
  		case 'w':
@@ -22,7 +22,7 @@ Tested-by: Anibal Monsalve Salazar <anibal@debian.org>
  			break;
 -#endif
  		default:	/* error */
- 			fprintf(stderr,	"usage: rpcbind [-adhilswf]\n");
+ 			fprintf(stderr,	"usage: rpcbind [-adhilswfr]\n");
 +#else
 +			fprintf(stderr,	"-w: rpcbind compiled without WARMSTART support.\n");
 +			/* FALLTHROUGH */

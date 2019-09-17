@@ -13,9 +13,9 @@ Last-Update: 2019-07-27
  .Dd September 14, 1992
  .Dt RPCBIND 8
  .Os
-@@ -138,6 +138,12 @@
- .Nm
- terminates.
+@@ -143,6 +143,12 @@
+ to open up random listening ports. Note that rpcinfo need this feature turned on
+ for work properly
  .El
 +.Sh FILES
 +If "/etc/default/rpcbind" exists, rpcbind will use the specified options at launch time

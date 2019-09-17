@@ -2,7 +2,7 @@ rpcinfo.8 renamed as rpcinfo.7
 
 --- a/man/rpcbind.8
 +++ b/man/rpcbind.8
-@@ -151,5 +151,4 @@
+@@ -156,5 +156,4 @@
  .Sh SEE ALSO
  .Xr rpcinfo 8
  .Sh LINUX PORT
