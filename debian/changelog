@@ -1,3 +1,11 @@
+rpcbind (1.2.5-8) UNRELEASED; urgency=medium
+
+  * Remove --enable-rmtcalls configuration flag (Closes: #870579). Add
+    patch to activate remote calls at run-time
+  * Add README.debian
+
+ -- Josue Ortega <josue@debian.org>  Tue, 17 Sep 2019 19:05:59 -0600
+
 rpcbind (1.2.5-7) unstable; urgency=medium
 
   * Enable remote calls using '--enable-rmtcalls' configuration flag.
