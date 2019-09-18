@@ -82,6 +82,15 @@ Last-Update: 2019-09-17
  	}
 --- a/man/rpcbind.8
 +++ b/man/rpcbind.8
+@@ -11,7 +11,7 @@
+ .Nd universal addresses to RPC program number mapper
+ .Sh SYNOPSIS
+ .Nm
+-.Op Fl adhiLls
++.Op Fl adhiLlsr
+ .Sh DESCRIPTION
+ The
+ .Nm
 @@ -137,6 +137,11 @@
  starts up. The state file is created when
  .Nm
@@ -90,7 +99,7 @@ Last-Update: 2019-09-17
 +Turn on remote calls. Cause
 +.Nm
 +to open up random listening ports. Note that rpcinfo need this feature turned on
-+for work properly
++for work properly.
  .El
  .Sh NOTES
  All RPC servers must be restarted if
