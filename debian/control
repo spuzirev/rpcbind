@@ -2,7 +2,7 @@ Source: rpcbind
 Section: net
 Priority: optional
 Maintainer: Josue Ortega <josue@debian.org>
-Build-Depends: debhelper-compat (= 12),
+Build-Depends: debhelper-compat (= 13),
  pkg-config,
  libtirpc-dev (>= 1.0.2),
  libwrap0-dev,
