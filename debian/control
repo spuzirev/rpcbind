@@ -8,6 +8,7 @@ Build-Depends: debhelper-compat (= 13),
  libwrap0-dev,
  libsystemd-dev [linux-any]
 Standards-Version: 4.4.0
+Rules-Requires-Root: no
 Homepage: http://sourceforge.net/projects/rpcbind/
 Vcs-Git: https://salsa.debian.org/debian/rpcbind.git
 Vcs-Browser: https://salsa.debian.org/debian/rpcbind
