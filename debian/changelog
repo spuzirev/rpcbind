@@ -7,6 +7,7 @@ rpcbind (1.2.5-9) UNRELEASED; urgency=medium
     the patch. (Closes: #963034)
   * Bump debhelper-compat to use (= 13)
   * debian/rules: Document Rulres-Requires-Root
+  * Add debian autopkgtest suite
 
  -- Josue Ortega <josue@debian.org>  Sun, 12 Jul 2020 18:26:51 -0600
 

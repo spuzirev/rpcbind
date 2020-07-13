@@ -1,0 +1,6 @@
+#!/bin/bash
+
+if ! pgrep -x "rpcbind" > /dev/null
+then
+    >&2 echo "rpcbind is not running"
+fi
