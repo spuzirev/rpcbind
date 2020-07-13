@@ -1,4 +1,4 @@
-rpcbind (1.2.5-10) UNRELEASED; urgency=medium
+rpcbind (1.2.5-9) UNRELEASED; urgency=medium
 
   * Document -r has been added as a Debian extension.Thanks to Daniel
     Shahaf <danielsh@apache.org> for the patch. (Closes: #948629)
