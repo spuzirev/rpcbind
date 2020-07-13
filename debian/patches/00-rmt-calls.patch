@@ -99,7 +99,7 @@ Last-Update: 2019-09-17
 +Turn on remote calls. Cause
 +.Nm
 +to open up random listening ports. Note that rpcinfo need this feature turned on
-+for work properly.
++for work properly. (This flag is a Debian extension.)
  .El
  .Sh NOTES
  All RPC servers must be restarted if

@@ -1,3 +1,10 @@
+rpcbind (1.2.5-10) UNRELEASED; urgency=medium
+
+  * Document -r has been added as a Debian extension.Thanks to Daniel
+    Shahaf <danielsh@apache.org> for the patch. (Closes: #948629)
+
+ -- Josue Ortega <josue@debian.org>  Sun, 12 Jul 2020 18:26:51 -0600
+
 rpcbind (1.2.5-8) unstable; urgency=medium
 
   * Remove --enable-rmtcalls configuration flag (Closes: #870579). Add
