@@ -1,4 +1,4 @@
-rpcbind (1.2.5-9) UNRELEASED; urgency=medium
+rpcbind (1.2.5-9) unstable; urgency=medium
 
   * Document -r has been added as a Debian extension.Thanks to Daniel
     Shahaf <danielsh@apache.org> for the patch. (Closes: #948629)
@@ -10,7 +10,7 @@ rpcbind (1.2.5-9) UNRELEASED; urgency=medium
   * Add debian autopkgtest suite
   * Bump Standards-Version to 4.5.0. No changes required
 
- -- Josue Ortega <josue@debian.org>  Sun, 12 Jul 2020 18:26:51 -0600
+ -- Josue Ortega <josue@debian.org>  Sun, 12 Jul 2020 19:22:37 -0600
 
 rpcbind (1.2.5-8) unstable; urgency=medium
 
