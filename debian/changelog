@@ -1,11 +1,11 @@
-rpcbind (1.2.6-1) UNRELEASED; urgency=medium
+rpcbind (1.2.6-1) experimental; urgency=medium
 
   * New upstream release (1.2.6):
     - Refresh debian/patches
     - Remove pcinfo-Fix-stack-buffer-overflow.patch. Path has been
       applied by upstream
 
- -- Josue Ortega <josue@debian.org>  Fri, 25 Jun 2021 19:20:59 -0600
+ -- Josue Ortega <josue@debian.org>  Fri, 25 Jun 2021 20:01:46 -0600
 
 rpcbind (1.2.5-9) unstable; urgency=medium
 
