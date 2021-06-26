@@ -11,7 +11,7 @@ Tested-by: Anibal Monsalve Salazar <anibal@debian.org>
 
 --- a/src/rpcbind.c
 +++ b/src/rpcbind.c
-@@ -915,13 +915,18 @@
+@@ -918,13 +918,18 @@
  		case 'r':
              rmtcalls = 1;
  			break;

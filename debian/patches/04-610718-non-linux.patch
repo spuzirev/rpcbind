@@ -1,6 +1,6 @@
 --- a/src/security.c
 +++ b/src/security.c
-@@ -72,7 +72,7 @@
+@@ -63,7 +63,7 @@
  #ifndef PORTMAP_LOG_SEVERITY
  # define PORTMAP_LOG_SEVERITY LOG_INFO
  #endif
