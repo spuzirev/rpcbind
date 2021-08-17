@@ -2,6 +2,7 @@ rpcbind (1.2.6-2) unstable; urgency=medium
 
   * Upload to unstable
   * Bump Standards-Version to 4.5.1. No changes required
+  * Bump debian/watch version to 4
 
  -- Josue Ortega <josue@debian.org>  Tue, 17 Aug 2021 09:31:36 -0600
 
