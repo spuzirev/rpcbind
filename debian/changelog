@@ -2,6 +2,7 @@ rpcbind (1.2.6-3) UNRELEASED; urgency=medium
 
   * Rebuild with debhelper >= 13.5.2. See #993316 for more information.
   * Bump Standards-Version to 4.6.0. No changes required.
+  * debian/copyright: Update debian/* copyright year.
 
  -- Josue Ortega <josue@debian.org>  Fri, 08 Apr 2022 08:33:11 -0600
 
