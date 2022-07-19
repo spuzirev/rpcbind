@@ -3,6 +3,7 @@ rpcbind (1.2.6-4) UNRELEASED; urgency=medium
   * Re-licence debian/patches/* to be under BSD-3-Clause license
     (Closes: #996883).
   * Remove obsolete debian/postinst file.
+  * Bump Standards-Version to 4.6.1. No chages required.
 
  -- Josue Ortega <josue@debian.org>  Tue, 19 Jul 2022 12:03:14 +0200
 
