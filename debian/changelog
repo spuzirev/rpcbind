@@ -1,9 +1,9 @@
-rpcbind (1.2.6-5) UNRELEASED; urgency=medium
+rpcbind (1.2.6-5) unstable; urgency=medium
 
   * debian/init.d: Remove init level 1 from Default-Stop
     (Closes: #1012444).
 
- -- Josue Ortega <josue@debian.org>  Wed, 20 Jul 2022 10:41:23 +0200
+ -- Josue Ortega <josue@debian.org>  Wed, 20 Jul 2022 10:57:14 +0200
 
 rpcbind (1.2.6-4) unstable; urgency=medium
 
