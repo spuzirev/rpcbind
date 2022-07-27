@@ -1,8 +1,8 @@
-rpcbind (1.2.6-6) UNRELEASED; urgency=medium
+rpcbind (1.2.6-6) unstable; urgency=medium
 
-  * Add missing postinst script creating _rpc user (Closes: ##1016064)
+  * Add missing postinst script creating _rpc user (Closes: #1016064)
 
- -- Josue Ortega <josue@debian.org>  Wed, 27 Jul 2022 03:18:55 -0600
+ -- Josue Ortega <josue@debian.org>  Wed, 27 Jul 2022 03:20:27 -0600
 
 rpcbind (1.2.6-5) unstable; urgency=medium
 
