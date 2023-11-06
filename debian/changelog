@@ -1,4 +1,4 @@
-rpcbind (1.2.6-7) UNRELEASED; urgency=medium
+rpcbind (1.2.6-7) unstable; urgency=medium
 
   * Install systemd units only once. Thanks to Helmut Grohne
    <helmutg@debian.org> for the patch. (Closes: #1054483)
@@ -9,7 +9,7 @@ rpcbind (1.2.6-7) UNRELEASED; urgency=medium
   * Drop dependency on obsolete package lsb-base.
   * debian/copyright: Update debian/* copyright holder year.
 
- -- Josue Ortega <josue@debian.org>  Mon, 06 Nov 2023 14:23:31 -0600
+ -- Josue Ortega <josue@debian.org>  Mon, 06 Nov 2023 17:38:53 -0600
 
 rpcbind (1.2.6-6) unstable; urgency=medium
 
