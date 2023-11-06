@@ -4,7 +4,7 @@ Source: https://sourceforge.net/projects/rpcbind/
 Comment: This package was debianized by Anibal Monsalve Salazar <anibal@debian.org> on
  Fri, 21 Aug 2009 18:51:29 +1000.
 
-Files: * 
+Files: *
 Copyright: 2005 - 2019 Bull S.A.
 License: BSD-3-Clause
 
@@ -52,7 +52,7 @@ License: BSD-3-Clause
 
 Files: debian/*
 Copyright: 2009 Anibal Monsalve Salazar <anibal@debian.org>
-           2022 Josue Ortega <josue@debian.org>
+           2023 Josue Ortega <josue@debian.org>
 License: BSD-3-Clause
 
 License: BSD-3-Clause
