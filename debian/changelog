@@ -1,4 +1,4 @@
-rpcbind (1.2.6-8) UNRELEASED; urgency=medium
+rpcbind (1.2.6-8) unstable; urgency=medium
 
   * Bump libtirpc-dev dependency to 1.3.4+ds-1.1. Closes: #1066880.
     Thanks Zixing Liu <zixing.liu@canonical.com> for the patch.
@@ -6,7 +6,7 @@ rpcbind (1.2.6-8) UNRELEASED; urgency=medium
     use pkgconf.
   * debian/copyright: Update debian/* copyright years.
 
- -- Josue Ortega <josue@debian.org>  Sun, 14 Apr 2024 18:21:50 -0600
+ -- Josue Ortega <josue@debian.org>  Sun, 14 Apr 2024 18:31:00 -0600
 
 rpcbind (1.2.6-7) unstable; urgency=medium
 
