@@ -4,6 +4,7 @@ rpcbind (1.2.6-8) UNRELEASED; urgency=medium
     Thanks Zixing Liu <zixing.liu@canonical.com> for the patch.
   * debian/control: Update package obsolet build-depend on pkg-config to
     use pkgconf.
+  * debian/copyright: Update debian/* copyright years.
 
  -- Josue Ortega <josue@debian.org>  Sun, 14 Apr 2024 18:21:50 -0600
 
