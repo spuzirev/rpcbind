@@ -16,7 +16,7 @@
 #                    RPC include NFS and NIS.
 ### END INIT INFO
 
-test -f /sbin/rpcbind || exit 0
+test -f /usr/sbin/rpcbind || exit 0
 
 . /lib/lsb/init-functions
 
@@ -45,15 +45,15 @@ start ()
         exit 1
     fi
     [ -x /sbin/restorecon ] && /sbin/restorecon $STATEDIR
-    pid=$( pidofproc /sbin/rpcbind )
+    pid=$( pidofproc /usr/sbin/rpcbind )
     if [ -n "$pid" ]
     then
         log_action_msg "Already running: rpcbind"
         exit 0
     fi
     log_daemon_msg "Starting RPC port mapper daemon" "rpcbind"
-    start-stop-daemon --start --quiet --oknodo --exec /sbin/rpcbind -- "$@"
-    pid=$( pidofproc /sbin/rpcbind )
+    start-stop-daemon --start --quiet --oknodo --exec /usr/sbin/rpcbind -- "$@"
+    pid=$( pidofproc /usr/sbin/rpcbind )
     echo -n "$pid" >"$PIDFILE"
     # /run/sendsigs.omit.d is created by /etc/init.d/mountkernfs.sh
     ln -sf "$PIDFILE" /run/sendsigs.omit.d/rpcbind
@@ -64,7 +64,7 @@ start ()
 stop ()
 {
     log_daemon_msg "Stopping RPC port mapper daemon" "rpcbind"
-    start-stop-daemon --stop --quiet --retry=TERM/30/KILL/5 --oknodo --exec /sbin/rpcbind
+    start-stop-daemon --stop --quiet --retry=TERM/30/KILL/5 --oknodo --exec /usr/sbin/rpcbind
     rm -f "$PIDFILE"
     log_end_msg $?
 }
@@ -90,7 +90,7 @@ case "$1" in
         start $OPTIONS
         ;;
     status)
-        status_of_proc /sbin/rpcbind rpcbind && exit 0 || exit $?
+        status_of_proc /usr/sbin/rpcbind rpcbind && exit 0 || exit $?
         ;;
     *)
         log_success_msg "Usage: /etc/init.d/rpcbind {start|stop|force-reload|restart|status}"
