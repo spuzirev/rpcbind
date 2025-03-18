@@ -1,8 +1,9 @@
 rpcbind (1.2.7-1) UNRELEASED; urgency=medium
 
-  * New upstream release (1.2.7). Closes: #1100071.
+  * New upstream release (1.2.7). (Closes: #1100071).
     + Refresh debian/patches.
   * debian/copyright: Update copyright holders years.
+  * Bump Standards-Version to use 4.7.1. New changes required.
 
  -- Josue Ortega <josue@debian.org>  Mon, 17 Mar 2025 18:30:46 -0600
 
