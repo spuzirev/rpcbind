@@ -1,11 +1,15 @@
-rpcbind (1.2.7-1) UNRELEASED; urgency=medium
+rpcbind (1.2.7-1) unstable; urgency=medium
 
   * New upstream release (1.2.7). (Closes: #1100071).
     + Refresh debian/patches.
   * debian/copyright: Update copyright holders years.
   * Bump Standards-Version to use 4.7.1. New changes required.
+  * debian/postinst:
+    + Update script to use --allow-bad-names instead of
+      deprecated ---force-name option.
+    + Add test to avoid attempt to create _rpc user if already exists.
 
- -- Josue Ortega <josue@debian.org>  Mon, 17 Mar 2025 18:30:46 -0600
+ -- Josue Ortega <josue@debian.org>  Mon, 17 Mar 2025 18:43:56 -0600
 
 rpcbind (1.2.6-8.1) unstable; urgency=medium
 
