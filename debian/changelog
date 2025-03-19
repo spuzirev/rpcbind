@@ -8,6 +8,7 @@ rpcbind (1.2.7-1) unstable; urgency=medium
     + Update script to use --allow-bad-names instead of
       deprecated ---force-name option.
     + Add test to avoid attempt to create _rpc user if already exists.
+  * debian/rules: Add missing fortified CPPFLAGS.
 
  -- Josue Ortega <josue@debian.org>  Mon, 17 Mar 2025 18:43:56 -0600
 
